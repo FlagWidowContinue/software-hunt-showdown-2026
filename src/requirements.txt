@@ -1,0 +1,3 @@
+# runtime pins for software-hunt-showdown-2026 (6aq6-b20001)
+rich
+# 6quj-2e56
