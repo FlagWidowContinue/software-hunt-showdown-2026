@@ -1,0 +1,6 @@
+# 6aq6-b20001
+bin/
+*.log
+composer.lock
+*.egg-info/
+# xc5j-02c5
